@@ -17,7 +17,7 @@ onnxsim==0.5.0
 opencv-contrib-python==4.13.0.92
 opencv-python==4.13.0.92
 packaging==26.0
-pillow==10.4.0
+pillow==12.2.0
 protobuf==5.29.6
 pupil_apriltags==1.0.4.post11
 Pygments==2.19.2
